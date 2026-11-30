@@ -1,0 +1,69 @@
+{
+  "origin": "https://salonnearme.pages.dev",
+  "siteName": "Salons Near Me",
+  "slug": "salon-service-and-hygiene-checklist",
+  "categoryLabel": "salon",
+  "kicker": "Salon service selection",
+  "title": "Choosing a Salon Near You: Services, Hygiene, Pricing and Booking Checks",
+  "description": "Compare nearby salons by the service you need, hygiene practices, stylist experience, transparent pricing and booking availability.",
+  "intro": "A salon listing is a starting point, not a quality guarantee. The best choice depends on the specific service, stylist, hygiene routine, product information, price clarity and whether the salon can accommodate your timing. Use the checklist before confirming an appointment.",
+  "guideCardTitle": "Salon guide: services, hygiene and appointment checks",
+  "guideCardDescription": "Compare the service, stylist, hygiene process and full price before booking.",
+  "sections": [
+    {
+      "heading": "Match the salon to the service",
+      "body": "A basic haircut, hair colour, chemical treatment, bridal service, nail work and skin treatment require different skills and preparation. Ask who will perform the service, how long it takes and whether a consultation or patch test is recommended for the product being used. Bring reference photos, but discuss hair texture, history and realistic results.",
+      "points": [
+        "Confirm the exact service and whether consultation is included.",
+        "Ask about stylist experience with the service you want.",
+        "For colouring or chemical treatments, discuss product, patch-test and aftercare instructions.",
+        "Check whether the appointment includes washing, drying or finishing."
+      ]
+    },
+    {
+      "heading": "Check hygiene and product handling",
+      "body": "Observe whether tools are cleaned between customers and whether disposable items are used where appropriate. Towels, capes, razors and manicure tools should be handled hygienically. If you have sensitive skin, allergies or a scalp condition, tell the professional before treatment and ask about ingredients. Do not proceed if the salon cannot explain its hygiene or product practices.",
+      "points": [
+        "Ask how scissors, clippers, combs and reusable tools are cleaned.",
+        "Check that fresh towels and clean capes are used.",
+        "Ask whether products are labelled and within their use period.",
+        "Do not proceed with visibly unclean equipment."
+      ]
+    },
+    {
+      "heading": "Confirm the full price before the service starts",
+      "body": "A displayed base price may not include length, product quantity, add-on treatments, taxes or styling. Ask for an itemised estimate and confirm the final scope before work begins. For complex colour or event services, ask how changes in time or product use affect the price and what aftercare is included.",
+      "points": [
+        "Confirm the price for your hair length or service level.",
+        "Ask which add-ons are optional and which are required.",
+        "Check cancellation, deposit and rescheduling terms.",
+        "Keep product details for follow-up or a future colour match."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I book a consultation before hair colouring?",
+      "a": "A consultation can help assess hair history, desired result, time and product options. Ask whether a patch or strand test is appropriate for the product and your circumstances."
+    },
+    {
+      "q": "What hygiene practices should I look for in a salon?",
+      "a": "Look for cleaned tools between customers, fresh towels, hygienic handling of razors and manicure tools, and clear product handling. Ask staff when a practice is not obvious."
+    },
+    {
+      "q": "Why can salon prices vary from the advertised rate?",
+      "a": "The final price may depend on hair length, product amount, stylist level, add-on services and treatment complexity. Ask for a full estimate before the service begins."
+    },
+    {
+      "q": "Can I bring a reference photo for a haircut?",
+      "a": "Yes. A reference photo helps explain shape and finish, but ask the stylist how the style will translate to your hair type, length and maintenance routine."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Department of Consumer Affairs",
+      "url": "https://consumeraffairs.nic.in/",
+      "note": "Consumer awareness and grievance information."
+    }
+  ]
+}
