@@ -65,5 +65,66 @@
       "url": "https://consumeraffairs.nic.in/",
       "note": "Consumer awareness and grievance information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "salon-service-prices-hygiene-and-appointment-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "salon",
+      "title": "Choosing a Salon: Service Prices, Hygiene, Product Questions and Booking",
+      "description": "Compare salons using practical checks for service scope, total price, tool hygiene, product suitability, appointment timing and aftercare.",
+      "intro": "A salon listing helps you discover nearby providers, but it does not confirm current prices, staff availability or hygiene practices. Confirm the service, ask about products and total charges, and choose a provider that explains its process clearly.",
+      "sections": [
+        {
+          "heading": "Confirm the service and total price",
+          "body": "A service name can cover different lengths, products or levels of work. Ask what is included, how long it may take and whether extra charges apply for add-ons or hair length. For chemical or colour services, discuss the expected result and any preparation or aftercare.",
+          "points": [
+            "Confirm the exact service and what the quoted price includes.",
+            "Ask about extra charges and expected duration.",
+            "Discuss colour, chemical or skin-service requirements before starting."
+          ]
+        },
+        {
+          "heading": "Check hygiene and tool handling",
+          "body": "Look for clean work surfaces and appropriate cleaning or single-use practices for tools that contact skin. Ask how instruments are disinfected between clients. If a service involves irritation, cuts or chemicals, explain any sensitivities and do not proceed if hygiene or product information is unclear.",
+          "points": [
+            "Observe how tools and work surfaces are cleaned between clients.",
+            "Ask whether single-use items are replaced for each customer.",
+            "Tell staff about allergies or sensitivities before a service."
+          ]
+        },
+        {
+          "heading": "Review products, consent and aftercare",
+          "body": "Ask which products will be used and request ingredient information if you have a sensitivity. For treatments with potential irritation or chemical exposure, ask about a patch test and aftercare as appropriate. Agree on the service before it begins and keep a record of product names if a reaction occurs.",
+          "points": [
+            "Ask about product brand and ingredients when needed.",
+            "Discuss patch testing and aftercare for treatments that warrant it.",
+            "Speak up if the service differs from what you agreed."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a salon listing confirm current service prices?",
+          "a": "Prices and promotions change. Confirm the exact service and any extra charges directly with the salon."
+        },
+        {
+          "q": "What hygiene checks should I make at a salon?",
+          "a": "Look for clean surfaces and appropriate disinfection or single-use tools, and ask how instruments are handled between customers."
+        },
+        {
+          "q": "Should I mention allergies before a salon treatment?",
+          "a": "Yes. Tell staff about known allergies or sensitivities and ask about product ingredients and appropriate testing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Department of Consumer Affairs",
+          "url": "https://consumeraffairs.nic.in/",
+          "note": "Consumer awareness and grievance information."
+        }
+      ]
+    }
   ]
 }
